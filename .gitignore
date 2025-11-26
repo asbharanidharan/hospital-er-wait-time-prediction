@@ -1,0 +1,17 @@
+# Python files
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+
+# Project specific files
+models/er_wait_model.pkl
+
+# Jupyter/VS Code specific files
+.ipynb_checkpoints
+.vscode/
+
+# Streamlit Cache
+.streamlit/
